@@ -1,9 +1,59 @@
 {
- "generatedAt": "2026-12-02T12:39:35.334077+00:00",
+ "generatedAt": "2026-12-03T16:52:09.111352+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
- "count": 3,
+ "count": 7,
  "items": [
+  {
+   "id": "e26d875fde53",
+   "title": "Brent petrol 93 doların altına indi: Arz artışı baskı yaratıyor - Paratic Haber",
+   "source": "Paratic Haber",
+   "date": "2026-12-03T13:18:10+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "6f55a3efef5c",
+   "title": "Brent petrol fiyatlarındaki düşüş akaryakıta indirim olarak yansıdı: Benzinde bir haftada 8 TL düşüş - Kıbrıs Postası",
+   "source": "Kıbrıs Postası",
+   "date": "2026-12-03T10:43:00+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "c50855362219",
+   "title": "Kasım Ayı Enflasyonu Açıklandı: TCMB Faiz İndirecek mi? - CryptoPotato",
+   "source": "CryptoPotato",
+   "date": "2026-12-03T09:43:48+00:00",
+   "engine": "rule",
+   "eventType": "inflation",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "68b086dedbcf",
+   "title": "Petrolün ateşi yeni ayda yükseldi! Brent petrol 96 doları aştı, 2027 için iki yönlü beklenti - Sabah",
+   "source": "Sabah",
+   "date": "2026-12-03T06:12:18+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": -1,
+   "confidence": 0.25
+  },
+  {
+   "id": "2102f3caa33d",
+   "title": "Faiz indirimi beklentisi rafa kalktı: Ekonomistler mart ayını işaret etti - Ekonomim",
+   "source": "Ekonomim",
+   "date": "2026-12-02T12:24:00+00:00",
+   "engine": "rule",
+   "eventType": "interest_rate",
+   "direction": 1,
+   "confidence": 0.25
+  },
   {
    "id": "7847e2fc1ff9",
    "title": "Brent petrol 95,49 dolara yükseldi: Hürmüz Boğazı'ndaki gerilim fiyatları artırdı - Kibris Gerçek",
@@ -22,16 +72,6 @@
    "engine": "rule",
    "eventType": "fx_pressure",
    "direction": -1,
-   "confidence": 0.35
-  },
-  {
-   "id": "10af047e986e",
-   "title": "Petrol fiyatları Kasım ayında yaklaşık %20 düştü; bu, Haziran ayından bu yana görülen en sert düşüş oldu. - Vietnam.vn",
-   "source": "Vietnam.vn",
-   "date": "2026-12-01T01:18:07+00:00",
-   "engine": "rule",
-   "eventType": "commodity_oil",
-   "direction": 1,
    "confidence": 0.35
   }
  ]
