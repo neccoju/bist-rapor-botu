@@ -1,9 +1,29 @@
 {
- "generatedAt": "2026-12-03T16:52:09.111352+00:00",
+ "generatedAt": "2026-12-04T22:10:12.073035+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
- "count": 7,
+ "count": 6,
  "items": [
+  {
+   "id": "341ec0fa264d",
+   "title": "Merkez Bankası faiz kararı ne zaman, saat kaçta? TCMB Merkez Bankası faiz indirimi olacak mı? - Habertürk",
+   "source": "Habertürk",
+   "date": "2026-12-04T12:46:24+00:00",
+   "engine": "rule",
+   "eventType": "interest_rate",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "736843cc404a",
+   "title": "SON DAKİKA | LPG’ye indirim geldi! Brent petrol 92 dolara geriledi: İşte 4 Aralık akaryakıt fiyatları... - Sabah",
+   "source": "Sabah",
+   "date": "2026-12-04T04:42:26+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
   {
    "id": "e26d875fde53",
    "title": "Brent petrol 93 doların altına indi: Arz artışı baskı yaratıyor - Paratic Haber",
@@ -43,36 +63,6 @@
    "eventType": "commodity_oil",
    "direction": -1,
    "confidence": 0.25
-  },
-  {
-   "id": "2102f3caa33d",
-   "title": "Faiz indirimi beklentisi rafa kalktı: Ekonomistler mart ayını işaret etti - Ekonomim",
-   "source": "Ekonomim",
-   "date": "2026-12-02T12:24:00+00:00",
-   "engine": "rule",
-   "eventType": "interest_rate",
-   "direction": 1,
-   "confidence": 0.25
-  },
-  {
-   "id": "7847e2fc1ff9",
-   "title": "Brent petrol 95,49 dolara yükseldi: Hürmüz Boğazı'ndaki gerilim fiyatları artırdı - Kibris Gerçek",
-   "source": "Kibris Gerçek",
-   "date": "2026-12-02T06:39:00+00:00",
-   "engine": "rule",
-   "eventType": "fx_pressure",
-   "direction": -1,
-   "confidence": 0.35
-  },
-  {
-   "id": "b2d5b0327eb0",
-   "title": "Petrol fiyatlarında yükseliş sürüyor: Brent petrol 95 doların üzerine çıktı - Evrensel",
-   "source": "Evrensel",
-   "date": "2026-12-02T04:54:00+00:00",
-   "engine": "rule",
-   "eventType": "fx_pressure",
-   "direction": -1,
-   "confidence": 0.35
   }
  ]
 }
