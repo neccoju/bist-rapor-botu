@@ -1,9 +1,39 @@
 {
- "generatedAt": "2026-12-10T05:14:23.246222+00:00",
+ "generatedAt": "2026-12-11T07:17:40.050221+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
  "count": 4,
  "items": [
+  {
+   "id": "2f68b9ed7b65",
+   "title": "Petrol fiyatları 90 doların altına indi - Bigpara",
+   "source": "Bigpara",
+   "date": "2026-12-11T06:28:15+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "4668eb59f7fd",
+   "title": "Merkez Bankası faiz kararı ne zaman, saat kaçta açıklanacak? 10 Aralık 2026 TCMB faiz indirimi beklentisi - Haberton",
+   "source": "Haberton",
+   "date": "2026-12-11T03:55:47+00:00",
+   "engine": "rule",
+   "eventType": "interest_rate",
+   "direction": 1,
+   "confidence": 0.25
+  },
+  {
+   "id": "bc7eb773ea28",
+   "title": "MERKEZ BANKASI FAİZ KARARI AÇIKLANDI! Merkez Bankası faiz kararı ne oldu? TCMB faizi sabit mi tuttu, artırdı mı? - Uzmanpara",
+   "source": "Uzmanpara",
+   "date": "2026-12-10T13:35:03+00:00",
+   "engine": "rule",
+   "eventType": "interest_rate",
+   "direction": -1,
+   "confidence": 0.35
+  },
   {
    "id": "5db4dc8dca8d",
    "title": "Petrol fiyatları güne düşüşle başladı: Brent petrol 88 doların altına geriledi - Evrensel",
@@ -13,36 +43,6 @@
    "eventType": "commodity_oil",
    "direction": 1,
    "confidence": 0.35
-  },
-  {
-   "id": "35fba65f15f7",
-   "title": "Faiz kararı öncesi 10 uzmandan ortak sinyal: İndirim takviminde hesaplar değişti - Ekonomim",
-   "source": "Ekonomim",
-   "date": "2026-12-08T18:28:00+00:00",
-   "engine": "rule",
-   "eventType": "interest_rate",
-   "direction": 1,
-   "confidence": 0.35
-  },
-  {
-   "id": "b7cf7bf59798",
-   "title": "Petrolde düşüş beklentisi güçleniyor! Brent 90 doların altına geriledi - Ekonomim",
-   "source": "Ekonomim",
-   "date": "2026-12-08T05:43:00+00:00",
-   "engine": "rule",
-   "eventType": "commodity_oil",
-   "direction": 1,
-   "confidence": 0.25
-  },
-  {
-   "id": "1160482d7312",
-   "title": "Petrolde kalıcı gerileme beklentisi! Brent petrol kritik seviyenin altına indi - CNBC-e",
-   "source": "CNBC-e",
-   "date": "2026-12-08T05:25:44+00:00",
-   "engine": "rule",
-   "eventType": "commodity_oil",
-   "direction": 1,
-   "confidence": 0.25
   }
  ]
 }
