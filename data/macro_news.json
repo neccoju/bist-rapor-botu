@@ -1,18 +1,28 @@
 {
- "generatedAt": "2026-12-15T11:40:57.458343+00:00",
+ "generatedAt": "2026-12-16T07:10:10.128790+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
- "count": 1,
+ "count": 2,
  "items": [
   {
-   "id": "e422c8732572",
-   "title": "Brent petrol sert çakıldı: Akaryakıtta büyük indirim yolda! - Yeni Akit Gazetesi",
-   "source": "Yeni Akit Gazetesi",
-   "date": "2026-12-13T13:00:52+00:00",
+   "id": "da451d565c70",
+   "title": "Petrol fiyatları ABD stoklarındaki düşüşle yükseldi: Brent petrol kritik sınırda - CNBC-e",
+   "source": "CNBC-e",
+   "date": "2026-12-16T04:49:53+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": -1,
+   "confidence": 0.35
+  },
+  {
+   "id": "ccb9f78da5a6",
+   "title": "SON DAKİKA | Petrol piyasasında sürpriz gelişme! ABD stokları beklentilerin aksine azaldı: Brent ne kadar oldu? - Sabah",
+   "source": "Sabah",
+   "date": "2026-12-16T04:20:25+00:00",
    "engine": "rule",
    "eventType": "commodity_oil",
    "direction": 1,
-   "confidence": 0.35
+   "confidence": 0.25
   }
  ]
 }
