@@ -325,6 +325,33 @@ function Get-TcmbUsdTryRate {
     return $null
 }
 
+function Get-EcbUsdTryRate {
+    # TCMB'ye ulasilamazsa yedek kaynak: ECB referans kuru (frankfurter.dev, anahtarsiz).
+    # Ceyrek-sonu USD/TRY'nin isareti icin (kar/zarar USD'ye cevrimi) fark onemsizdir.
+    param(
+        [datetime]$Date,
+        [int]$TimeoutSec = 10
+    )
+
+    $url = 'https://api.frankfurter.dev/v1/{0}?base=USD&symbols=TRY' -f $Date.Date.ToString('yyyy-MM-dd')
+    try {
+        $resp = Invoke-RestMethod -Uri $url -Method Get -TimeoutSec $TimeoutSec -ErrorAction Stop
+        $rate = ConvertTo-DoubleOrNull (Get-ObjectPropertyValue -Object $resp.rates -Name 'TRY')
+        if ($null -ne $rate -and $rate -gt 0) {
+            return [pscustomobject]@{
+                RequestedDate = $Date.Date
+                RateDate = [datetime]$resp.date
+                Rate = $rate
+            }
+        }
+    }
+    catch {
+        Write-Warning "ECB USD/TRY ($($Date.ToString('yyyy-MM-dd'))) alinamadi: $($_.Exception.Message)"
+    }
+
+    return $null
+}
+
 function Get-TcmbUsdTryRates {
     param(
         [datetime[]]$Dates,
@@ -334,15 +361,31 @@ function Get-TcmbUsdTryRates {
 
     $rates = @{}
     $startedAt = Get-Date
+    # Devre kesici: TCMB bir tarihte hic cevap vermezse kalan tarihlerde tekrar
+    # denenmez (onceden ilk tarih tum 20 sn butceyi yiyip TUM kurlar bos kaliyordu).
+    $tcmbDown = $false
     foreach ($date in @($Dates | Sort-Object -Unique)) {
-        if ($MaxElapsedSec -gt 0 -and ((Get-Date) - $startedAt).TotalSeconds -ge $MaxElapsedSec) {
-            break
-        }
-
         $key = $date.Date.ToString('yyyy-MM-dd')
-        if (-not $rates.ContainsKey($key)) {
-            $rates[$key] = Get-TcmbUsdTryRate -Date $date -TimeoutSec $TimeoutSec
+        if ($rates.ContainsKey($key)) { continue }
+
+        $rate = $null
+        $withinBudget = $MaxElapsedSec -le 0 -or ((Get-Date) - $startedAt).TotalSeconds -lt $MaxElapsedSec
+        if (-not $tcmbDown -and $withinBudget) {
+            $rate = Get-TcmbUsdTryRate -Date $date -TimeoutSec $TimeoutSec
+            if ($null -eq $rate) { $tcmbDown = $true }
         }
+        if ($null -eq $rate) {
+            $rate = Get-EcbUsdTryRate -Date $date
+        }
+        $rates[$key] = $rate
+    }
+
+    $missing = @($rates.Keys | Where-Object { $null -eq $rates[$_] }).Count
+    if ($missing -gt 0) {
+        Write-Warning "USD/TRY: $missing/$($rates.Count) ceyrek sonu kuru alinamadi; USD bazli kar sayimlari eksik kalacak."
+    }
+    elseif ($tcmbDown) {
+        Write-Host 'USD/TRY: TCMB yanit vermedi, ceyrek sonu kurlari ECB yedeginden alindi.'
     }
 
     return $rates

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradingview-screener"
+version = "3.0.0"
+description = "Yerel yer tutucu: gercek paket PyPI'dan kaldirildi; borsapy importu icin. Scanner kullanilmaz."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["tradingview_screener"]
