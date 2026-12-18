@@ -1,9 +1,39 @@
 {
- "generatedAt": "2026-12-17T19:19:06.411560+00:00",
+ "generatedAt": "2026-12-18T19:15:25.322452+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
  "count": 7,
  "items": [
+  {
+   "id": "4bd9de521c74",
+   "title": "Petrol fiyatları geriledi: Orta Doğu'daki gerilim haftalık kazancı destekliyor - EKOTÜRK",
+   "source": "EKOTÜRK",
+   "date": "2026-12-18T16:24:49+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "63a5f19de226",
+   "title": "Brent petrol Hürmüz’de artan gerilime rağmen geriledi - Uzmanpara",
+   "source": "Uzmanpara",
+   "date": "2026-12-18T06:29:54+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
+  {
+   "id": "c081a0e4df59",
+   "title": "Brent petrol fiyatı 90 dolara yaklaştı, Nasdaq %4'ün üzerinde yükseldi. - Vietnam.vn",
+   "source": "Vietnam.vn",
+   "date": "2026-12-18T05:38:57+00:00",
+   "engine": "rule",
+   "eventType": "fx_pressure",
+   "direction": -1,
+   "confidence": 0.35
+  },
   {
    "id": "ad177474c907",
    "title": "TCMB'den faiz kararı sonrası enflasyon ve sıkılaşma değerlendirmesi - 24 Saat Gazetesi Ankara",
@@ -43,36 +73,6 @@
    "eventType": "interest_rate",
    "direction": 1,
    "confidence": 0.35
-  },
-  {
-   "id": "c8e8f6c44523",
-   "title": "ING: Rezerv baskısı Türkiye’de faiz indirimlerini geciktiriyor - EKOTÜRK",
-   "source": "EKOTÜRK",
-   "date": "2026-12-16T19:06:59+00:00",
-   "engine": "rule",
-   "eventType": "interest_rate",
-   "direction": 1,
-   "confidence": 0.35
-  },
-  {
-   "id": "da451d565c70",
-   "title": "Petrol fiyatları ABD stoklarındaki düşüşle yükseldi: Brent petrol kritik sınırda - CNBC-e",
-   "source": "CNBC-e",
-   "date": "2026-12-16T04:49:53+00:00",
-   "engine": "rule",
-   "eventType": "commodity_oil",
-   "direction": -1,
-   "confidence": 0.35
-  },
-  {
-   "id": "ccb9f78da5a6",
-   "title": "SON DAKİKA | Petrol piyasasında sürpriz gelişme! ABD stokları beklentilerin aksine azaldı: Brent ne kadar oldu? - Sabah",
-   "source": "Sabah",
-   "date": "2026-12-16T04:20:25+00:00",
-   "engine": "rule",
-   "eventType": "commodity_oil",
-   "direction": 1,
-   "confidence": 0.25
   }
  ]
 }
