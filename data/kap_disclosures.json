@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-21T14:27:36.011578+00:00",
+  "generatedAt": "2026-12-21T14:32:48.503977+00:00",
   "source": "borsapy 0.10.2",
   "universeSize": 806,
-  "rotationCursor": 691,
+  "rotationCursor": 791,
   "lastRun": {
     "priorityCount": 0,
     "prioritySymbols": [],
     "restSliceSize": 100,
-    "restSliceStart": 591,
+    "restSliceStart": 691,
     "restProcessed": 100,
     "processed": 100,
-    "fetchedOk": 98,
-    "newDisclosures": 69,
+    "fetchedOk": 99,
+    "newDisclosures": 61,
     "errors": 0,
     "cooldowns": 0,
-    "elapsedSec": 112
+    "elapsedSec": 100
   },
   "stocksWithNews": 795,
-  "totalDisclosures": 30356,
+  "totalDisclosures": 30359,
   "errors": 0,
   "categorySummary": {
-    "Piyasa/Teknik": 9964,
-    "Borclanma Araci": 4666,
-    "Bilanco/Finansal": 3353,
-    "Diger": 2867,
-    "Ozel Durum (Genel)": 2424,
+    "Piyasa/Teknik": 9980,
+    "Borclanma Araci": 4660,
+    "Bilanco/Finansal": 3348,
+    "Diger": 2863,
+    "Ozel Durum (Genel)": 2426,
     "Geri Alim": 1768,
-    "Sirket Bilgi": 1268,
-    "Insider/Pay Bildirimi": 1249,
-    "Kredi Notu": 464,
+    "Sirket Bilgi": 1271,
+    "Insider/Pay Bildirimi": 1251,
+    "Kredi Notu": 462,
     "Genel Kurul": 396,
-    "Kurumsal Yonetim": 382,
+    "Kurumsal Yonetim": 381,
     "Ihale/Sozlesme": 342,
     "Sermaye Artirimi": 309,
-    "Halka Arz": 208,
-    "Bagimsiz Denetim": 176,
+    "Halka Arz": 209,
+    "Bagimsiz Denetim": 175,
     "Temettu": 165,
-    "Varlik Alim/Satim": 150,
-    "Hak Kullanimi": 130,
+    "Varlik Alim/Satim": 149,
+    "Hak Kullanimi": 129,
     "Hukuki/Dava": 43,
     "Birlesme/Devralma": 32
   },
@@ -107686,6 +107686,15 @@
     ],
     "THYAO": [
       {
+        "date": "21.12.2026 09:04:55",
+        "title": "Pay Alım Satım Bildirimi",
+        "category": "Insider/Pay Bildirimi",
+        "importance": "insider",
+        "direction": "~",
+        "disclosureId": "1713986",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713986"
+      },
+      {
         "date": "18.12.2026 08:49:19",
         "title": "Kamuyu Aydınlatma Platformu Duyurusu",
         "category": "Diger",
@@ -108035,15 +108044,6 @@
         "direction": "?",
         "disclosureId": "1666846",
         "url": "https://www.kap.org.tr/tr/Bildirim/1666846"
-      },
-      {
-        "date": "22.09.2026 11:16:04",
-        "title": "Temerrüt İşlemi",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1666463",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1666463"
       }
     ],
     "TTKOM": [
@@ -108410,6 +108410,15 @@
     ],
     "GARAN": [
       {
+        "date": "18.12.2026 18:54:19",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713891",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713891"
+      },
+      {
         "date": "17.12.2026 19:15:23",
         "title": "Payların Geri Alınmasına İlişkin Bildirim",
         "category": "Geri Alim",
@@ -108759,18 +108768,18 @@
         "direction": "?",
         "disclosureId": "1692058",
         "url": "https://www.kap.org.tr/tr/Bildirim/1692058"
-      },
-      {
-        "date": "03.11.2026 19:54:06",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1691943",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1691943"
       }
     ],
     "HALKB": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
       {
         "date": "17.12.2026 18:14:45",
         "title": "Şirket Genel Bilgi Formu",
@@ -109121,15 +109130,6 @@
         "direction": "0",
         "disclosureId": "1678386",
         "url": "https://www.kap.org.tr/tr/Bildirim/1678386"
-      },
-      {
-        "date": "08.10.2026 17:45:26",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1677614",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1677614"
       }
     ],
     "ISCTR": [
@@ -109496,6 +109496,24 @@
     ],
     "TURSG": [
       {
+        "date": "21.12.2026 10:05:35",
+        "title": "Pay Alım Satım Bildirimi",
+        "category": "Insider/Pay Bildirimi",
+        "importance": "insider",
+        "direction": "~",
+        "disclosureId": "1714050",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714050"
+      },
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
         "date": "16.12.2026 18:46:26",
         "title": "Payların Geri Alınmasına İlişkin Bildirim",
         "category": "Geri Alim",
@@ -109836,27 +109854,27 @@
         "direction": "0",
         "disclosureId": "1685281",
         "url": "https://www.kap.org.tr/tr/Bildirim/1685281"
-      },
-      {
-        "date": "21.10.2026 11:30:55",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1684888",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1684888"
-      },
-      {
-        "date": "19.10.2026 21:06:57",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1684180",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1684180"
       }
     ],
     "VAKBN": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
+        "date": "18.12.2026 17:40:47",
+        "title": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
+        "category": "Borclanma Araci",
+        "importance": "debt",
+        "direction": "0",
+        "disclosureId": "1713806",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713806"
+      },
       {
         "date": "18.12.2026 15:09:49",
         "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
@@ -110198,24 +110216,6 @@
         "direction": "0",
         "disclosureId": "1697724",
         "url": "https://www.kap.org.tr/tr/Bildirim/1697724"
-      },
-      {
-        "date": "09.11.2026 14:08:27",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1694890",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1694890"
-      },
-      {
-        "date": "06.11.2026 10:10:06",
-        "title": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
-        "category": "Kredi Notu",
-        "importance": "high",
-        "direction": "~",
-        "disclosureId": "1693614",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1693614"
       }
     ],
     "YKBNK": [
@@ -110582,6 +110582,24 @@
     ],
     "YEOTK": [
       {
+        "date": "21.12.2026 10:34:04",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714087",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714087"
+      },
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
         "date": "18.12.2026 09:01:16",
         "title": "Özel Durum Açıklaması (Genel)",
         "category": "Ozel Durum (Genel)",
@@ -110922,24 +110940,6 @@
         "direction": "?",
         "disclosureId": "1671000",
         "url": "https://www.kap.org.tr/tr/Bildirim/1671000"
-      },
-      {
-        "date": "01.10.2026 19:04:35",
-        "title": "Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2",
-        "category": "Kurumsal Yonetim",
-        "importance": "governance",
-        "direction": "0",
-        "disclosureId": "1670990",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1670990"
-      },
-      {
-        "date": "01.10.2026 19:02:24",
-        "title": "Şirket Genel Bilgi Formu",
-        "category": "Sirket Bilgi",
-        "importance": "governance",
-        "direction": "0",
-        "disclosureId": "1670987",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1670987"
       }
     ],
     "DNYVA": [
@@ -223183,6 +223183,15 @@
     ],
     "TAE": [
       {
+        "date": "18.12.2026 17:41:00",
+        "title": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+        "category": "Diger",
+        "importance": "other",
+        "direction": "?",
+        "disclosureId": "1713807",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713807"
+      },
+      {
         "date": "16.12.2026 22:40:44",
         "title": "Sorumluluk Beyanı (Konsolide)",
         "category": "Bilanco/Finansal",
@@ -223532,19 +223541,19 @@
         "direction": "0",
         "disclosureId": "1621790",
         "url": "https://www.kap.org.tr/tr/Bildirim/1621790"
-      },
-      {
-        "date": "29.06.2026 17:32:52",
-        "title": "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1621575",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1621575"
       }
     ],
     "TRBNK": [
       {
+        "date": "18.12.2026 17:41:00",
+        "title": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+        "category": "Diger",
+        "importance": "other",
+        "direction": "?",
+        "disclosureId": "1713807",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713807"
+      },
+      {
         "date": "16.12.2026 22:40:44",
         "title": "Sorumluluk Beyanı (Konsolide)",
         "category": "Bilanco/Finansal",
@@ -223894,15 +223903,6 @@
         "direction": "0",
         "disclosureId": "1621790",
         "url": "https://www.kap.org.tr/tr/Bildirim/1621790"
-      },
-      {
-        "date": "29.06.2026 17:32:52",
-        "title": "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1621575",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1621575"
       }
     ],
     "TERA": [
@@ -224631,6 +224631,15 @@
     ],
     "TEHOL": [
       {
+        "date": "21.12.2026 10:01:34",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714033",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714033"
+      },
+      {
         "date": "18.12.2026 10:00:15",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -224980,15 +224989,6 @@
         "direction": "0",
         "disclosureId": "1694384",
         "url": "https://www.kap.org.tr/tr/Bildirim/1694384"
-      },
-      {
-        "date": "06.11.2026 19:19:31",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1694383",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1694383"
       }
     ],
     "TFNVK": [
@@ -226895,6 +226895,15 @@
     ],
     "TLMAN": [
       {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
         "date": "18.12.2026 15:56:05",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -227244,18 +227253,18 @@
         "direction": "?",
         "disclosureId": "1622825",
         "url": "https://www.kap.org.tr/tr/Bildirim/1622825"
-      },
-      {
-        "date": "30.06.2026 16:25:08",
-        "title": "Bağımsız Denetim Kuruluşunun Belirlenmesi",
-        "category": "Bagimsiz Denetim",
-        "importance": "governance",
-        "direction": "0",
-        "disclosureId": "1621949",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1621949"
       }
     ],
     "TSPOR": [
+      {
+        "date": "18.12.2026 18:30:03",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713866",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713866"
+      },
       {
         "date": "15.12.2026 17:52:53",
         "title": "Bağımsız Denetim Kuruluşunun Belirlenmesi",
@@ -227606,18 +227615,36 @@
         "direction": "+",
         "disclosureId": "1646172",
         "url": "https://www.kap.org.tr/tr/Bildirim/1646172"
-      },
-      {
-        "date": "10.08.2026 12:03:28",
-        "title": "Transfer Görüşmelerinin Sonuçlanması veya Sona Ermesi",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1646171",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1646171"
       }
     ],
     "TDGYO": [
+      {
+        "date": "21.12.2026 10:41:27",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714094",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714094"
+      },
+      {
+        "date": "21.12.2026 10:28:04",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714081",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714081"
+      },
+      {
+        "date": "21.12.2026 10:15:57",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714063",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714063"
+      },
       {
         "date": "17.12.2026 12:54:25",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -227950,33 +227977,6 @@
         "direction": "0",
         "disclosureId": "1649036",
         "url": "https://www.kap.org.tr/tr/Bildirim/1649036"
-      },
-      {
-        "date": "10.08.2026 18:26:29",
-        "title": "Katılım Finansı İlkeleri Bilgi Formu ",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1646975",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1646975"
-      },
-      {
-        "date": "07.08.2026 18:36:16",
-        "title": "Sorumluluk Beyanı (Konsolide Olmayan)",
-        "category": "Bilanco/Finansal",
-        "importance": "earnings",
-        "direction": "0",
-        "disclosureId": "1645614",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1645614"
-      },
-      {
-        "date": "07.08.2026 18:35:59",
-        "title": "Portföy Sınırlamalarına Uyumun Kontrolü",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1645612",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1645612"
       }
     ],
     "TSGYO": [
@@ -228660,6 +228660,33 @@
     ],
     "TUKAS": [
       {
+        "date": "18.12.2026 18:21:39",
+        "title": "Kredi Derecelendirmesi",
+        "category": "Kredi Notu",
+        "importance": "high",
+        "direction": "~",
+        "disclosureId": "1713859",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713859"
+      },
+      {
+        "date": "18.12.2026 18:16:58",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713850",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713850"
+      },
+      {
+        "date": "18.12.2026 18:16:40",
+        "title": "Kredi Derecelendirmesi",
+        "category": "Kredi Notu",
+        "importance": "high",
+        "direction": "~",
+        "disclosureId": "1713848",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713848"
+      },
+      {
         "date": "17.12.2026 18:24:23",
         "title": "Payların Geri Alınmasına İlişkin Bildirim",
         "category": "Geri Alim",
@@ -228991,33 +229018,6 @@
         "direction": "+",
         "disclosureId": "1688360",
         "url": "https://www.kap.org.tr/tr/Bildirim/1688360"
-      },
-      {
-        "date": "23.10.2026 14:59:01",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1686625",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1686625"
-      },
-      {
-        "date": "21.10.2026 18:15:50",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1685315",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1685315"
-      },
-      {
-        "date": "20.10.2026 18:21:42",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1684586",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1684586"
       }
     ],
     "TRCAS": [
@@ -230688,6 +230688,24 @@
     ],
     "TCELL": [
       {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
+        "date": "18.12.2026 18:45:23",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713885",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713885"
+      },
+      {
         "date": "11.12.2026 16:38:31",
         "title": "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme",
         "category": "Insider/Pay Bildirimi",
@@ -231028,27 +231046,18 @@
         "direction": "0",
         "disclosureId": "1686075",
         "url": "https://www.kap.org.tr/tr/Bildirim/1686075"
-      },
-      {
-        "date": "22.10.2026 19:58:02",
-        "title": "Maddi Duran Varlık Alımı",
-        "category": "Varlik Alim/Satim",
-        "importance": "high",
-        "direction": "~",
-        "disclosureId": "1686074",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1686074"
-      },
-      {
-        "date": "21.10.2026 18:12:32",
-        "title": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1685308",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1685308"
       }
     ],
     "TRKNT": [
+      {
+        "date": "21.12.2026 11:22:02",
+        "title": "Şirket Genel Bilgi Formu",
+        "category": "Sirket Bilgi",
+        "importance": "governance",
+        "direction": "0",
+        "disclosureId": "1714135",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714135"
+      },
       {
         "date": "11.12.2026 17:45:30",
         "title": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
@@ -231399,18 +231408,27 @@
         "direction": "0",
         "disclosureId": "1619011",
         "url": "https://www.kap.org.tr/tr/Bildirim/1619011"
-      },
-      {
-        "date": "18.06.2026 16:55:50",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1618629",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1618629"
       }
     ],
     "TMSN": [
+      {
+        "date": "21.12.2026 10:12:10",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714058",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714058"
+      },
+      {
+        "date": "21.12.2026 10:00:04",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714021",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714021"
+      },
       {
         "date": "07.12.2026 14:22:44",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -231752,24 +231770,6 @@
         "direction": "~",
         "disclosureId": "1669751",
         "url": "https://www.kap.org.tr/tr/Bildirim/1669751"
-      },
-      {
-        "date": "29.09.2026 18:16:30",
-        "title": "Kredi Derecelendirmesi",
-        "category": "Kredi Notu",
-        "importance": "high",
-        "direction": "~",
-        "disclosureId": "1669730",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1669730"
-      },
-      {
-        "date": "28.09.2026 10:49:06",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1668597",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1668597"
       }
     ],
     "TRALT": [
@@ -232136,6 +232136,24 @@
     ],
     "PRKAB": [
       {
+        "date": "18.12.2026 20:49:21",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713922",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713922"
+      },
+      {
+        "date": "18.12.2026 17:57:30",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713825",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713825"
+      },
+      {
         "date": "16.12.2026 16:51:10",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -232476,24 +232494,6 @@
         "direction": "?",
         "disclosureId": "1644814",
         "url": "https://www.kap.org.tr/tr/Bildirim/1644814"
-      },
-      {
-        "date": "05.08.2026 21:31:47",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1643979",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1643979"
-      },
-      {
-        "date": "05.08.2026 21:29:46",
-        "title": "TSRS Uyumlu Sürdürülebilirlik Raporu",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1643977",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1643977"
       }
     ],
     "TTRAK": [
@@ -232859,6 +232859,15 @@
       }
     ],
     "TBORG": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
       {
         "date": "11.12.2026 17:09:04",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -233530,6 +233539,15 @@
     ],
     "TGB": [
       {
+        "date": "18.12.2026 18:54:19",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713891",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713891"
+      },
+      {
         "date": "17.12.2026 19:15:23",
         "title": "Payların Geri Alınmasına İlişkin Bildirim",
         "category": "Geri Alim",
@@ -233879,18 +233897,18 @@
         "direction": "?",
         "disclosureId": "1692058",
         "url": "https://www.kap.org.tr/tr/Bildirim/1692058"
-      },
-      {
-        "date": "03.11.2026 19:54:06",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1691943",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1691943"
       }
     ],
     "THL": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
       {
         "date": "17.12.2026 18:14:45",
         "title": "Şirket Genel Bilgi Formu",
@@ -234241,15 +234259,6 @@
         "direction": "0",
         "disclosureId": "1678386",
         "url": "https://www.kap.org.tr/tr/Bildirim/1678386"
-      },
-      {
-        "date": "08.10.2026 17:45:26",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1677614",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1677614"
       }
     ],
     "EXIMB": [
@@ -237874,6 +237883,24 @@
     ],
     "SISE": [
       {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
+        "date": "18.12.2026 18:18:35",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713853",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713853"
+      },
+      {
         "date": "17.12.2026 10:30:10",
         "title": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
         "category": "Kredi Notu",
@@ -238214,27 +238241,27 @@
         "direction": "~",
         "disclosureId": "1654241",
         "url": "https://www.kap.org.tr/tr/Bildirim/1654241"
-      },
-      {
-        "date": "21.08.2026 18:15:08",
-        "title": "Kredi Derecelendirmesi",
-        "category": "Kredi Notu",
-        "importance": "high",
-        "direction": "~",
-        "disclosureId": "1654183",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1654183"
-      },
-      {
-        "date": "20.08.2026 16:36:29",
-        "title": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1653533",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1653533"
       }
     ],
     "TVB": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
+      {
+        "date": "18.12.2026 17:40:47",
+        "title": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
+        "category": "Borclanma Araci",
+        "importance": "debt",
+        "direction": "0",
+        "disclosureId": "1713806",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713806"
+      },
       {
         "date": "18.12.2026 15:09:49",
         "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
@@ -238576,24 +238603,6 @@
         "direction": "0",
         "disclosureId": "1697724",
         "url": "https://www.kap.org.tr/tr/Bildirim/1697724"
-      },
-      {
-        "date": "09.11.2026 14:08:27",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1694890",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1694890"
-      },
-      {
-        "date": "06.11.2026 10:10:06",
-        "title": "Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
-        "category": "Kredi Notu",
-        "importance": "high",
-        "direction": "~",
-        "disclosureId": "1693614",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1693614"
       }
     ],
     "TV8TV": [
@@ -238887,6 +238896,15 @@
       }
     ],
     "UFUK": [
+      {
+        "date": "21.12.2026 16:37:34",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714383",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714383"
+      },
       {
         "date": "18.12.2026 10:24:28",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -239237,18 +239255,27 @@
         "direction": "?",
         "disclosureId": "1680401",
         "url": "https://www.kap.org.tr/tr/Bildirim/1680401"
-      },
-      {
-        "date": "13.10.2026 15:50:35",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1680388",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1680388"
       }
     ],
     "ULAS": [
+      {
+        "date": "21.12.2026 16:07:02",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714344",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714344"
+      },
+      {
+        "date": "21.12.2026 10:00:16",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714025",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714025"
+      },
       {
         "date": "16.12.2026 17:44:20",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -239590,27 +239617,27 @@
         "direction": "?",
         "disclosureId": "1653219",
         "url": "https://www.kap.org.tr/tr/Bildirim/1653219"
-      },
-      {
-        "date": "19.08.2026 22:25:33",
-        "title": "Faaliyet Raporu (Konsolide)",
-        "category": "Bilanco/Finansal",
-        "importance": "earnings",
-        "direction": "0",
-        "disclosureId": "1653218",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1653218"
-      },
-      {
-        "date": "19.08.2026 22:25:24",
-        "title": "Finansal Rapor",
-        "category": "Bilanco/Finansal",
-        "importance": "earnings",
-        "direction": "0",
-        "disclosureId": "1653217",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1653217"
       }
     ],
     "ULUFA": [
+      {
+        "date": "18.12.2026 18:26:53",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713863",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713863"
+      },
+      {
+        "date": "18.12.2026 17:40:47",
+        "title": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
+        "category": "Borclanma Araci",
+        "importance": "debt",
+        "direction": "0",
+        "disclosureId": "1713806",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713806"
+      },
       {
         "date": "18.12.2026 10:03:20",
         "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
@@ -239952,27 +239979,27 @@
         "direction": "0",
         "disclosureId": "1677742",
         "url": "https://www.kap.org.tr/tr/Bildirim/1677742"
-      },
-      {
-        "date": "02.10.2026 17:13:47",
-        "title": "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1671470",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1671470"
-      },
-      {
-        "date": "02.10.2026 12:16:35",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1671265",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1671265"
       }
     ],
     "ULUSE": [
+      {
+        "date": "21.12.2026 12:07:11",
+        "title": "Şirket Genel Bilgi Formu",
+        "category": "Sirket Bilgi",
+        "importance": "governance",
+        "direction": "0",
+        "disclosureId": "1714170",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714170"
+      },
+      {
+        "date": "21.12.2026 12:06:56",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1714169",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714169"
+      },
       {
         "date": "17.12.2026 14:25:47",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -240314,27 +240341,18 @@
         "direction": "0",
         "disclosureId": "1651862",
         "url": "https://www.kap.org.tr/tr/Bildirim/1651862"
-      },
-      {
-        "date": "17.08.2026 18:10:13",
-        "title": "Herhangi Bir Otoriteye Mali Tablo Verilmesi",
-        "category": "Bilanco/Finansal",
-        "importance": "earnings",
-        "direction": "0",
-        "disclosureId": "1651240",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1651240"
-      },
-      {
-        "date": "14.08.2026 10:00:17",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1649912",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1649912"
       }
     ],
     "ULUUN": [
+      {
+        "date": "18.12.2026 18:31:59",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713875",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713875"
+      },
       {
         "date": "16.12.2026 17:54:10",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -240685,15 +240703,6 @@
         "direction": "0",
         "disclosureId": "1692804",
         "url": "https://www.kap.org.tr/tr/Bildirim/1692804"
-      },
-      {
-        "date": "04.11.2026 19:18:38",
-        "title": "Payların Geri Alınmasına İlişkin Bildirim",
-        "category": "Geri Alim",
-        "importance": "high",
-        "direction": "+",
-        "disclosureId": "1692748",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1692748"
       }
     ],
     "UMPAS": [
@@ -241422,6 +241431,24 @@
     ],
     "UCAYM": [
       {
+        "date": "21.12.2026 16:24:21",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714371",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714371"
+      },
+      {
+        "date": "18.12.2026 19:24:40",
+        "title": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Dışında Farklı bir Kuruluş Tarafından Hazırlanan)",
+        "category": "Halka Arz",
+        "importance": "high",
+        "direction": "~",
+        "disclosureId": "1713906",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713906"
+      },
+      {
         "date": "10.12.2026 10:33:16",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -241762,24 +241789,6 @@
         "direction": "0",
         "disclosureId": "1652979",
         "url": "https://www.kap.org.tr/tr/Bildirim/1652979"
-      },
-      {
-        "date": "19.08.2026 18:40:13",
-        "title": "Finansal Rapor",
-        "category": "Bilanco/Finansal",
-        "importance": "earnings",
-        "direction": "0",
-        "disclosureId": "1652977",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1652977"
-      },
-      {
-        "date": "18.08.2026 16:28:57",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1652032",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1652032"
       }
     ],
     "ULKER": [
@@ -242870,6 +242879,24 @@
     ],
     "VAKFN": [
       {
+        "date": "21.12.2026 11:37:10",
+        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
+        "category": "Borclanma Araci",
+        "importance": "debt",
+        "direction": "0",
+        "disclosureId": "1714148",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714148"
+      },
+      {
+        "date": "21.12.2026 10:01:52",
+        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
+        "category": "Borclanma Araci",
+        "importance": "debt",
+        "direction": "0",
+        "disclosureId": "1714035",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714035"
+      },
+      {
         "date": "17.12.2026 11:38:44",
         "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)",
         "category": "Borclanma Araci",
@@ -243210,24 +243237,6 @@
         "direction": "?",
         "disclosureId": "1658962",
         "url": "https://www.kap.org.tr/tr/Bildirim/1658962"
-      },
-      {
-        "date": "31.08.2026 13:34:09",
-        "title": "Tertip İhraç Belgesi",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1656179",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1656179"
-      },
-      {
-        "date": "14.08.2026 18:12:42",
-        "title": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-        "category": "Diger",
-        "importance": "other",
-        "direction": "?",
-        "disclosureId": "1650390",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1650390"
       }
     ],
     "VKGYO": [
@@ -243594,6 +243603,24 @@
     ],
     "VKFYO": [
       {
+        "date": "21.12.2026 17:20:14",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1714444",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714444"
+      },
+      {
+        "date": "21.12.2026 17:20:04",
+        "title": "Haftalık Rapor",
+        "category": "Diger",
+        "importance": "other",
+        "direction": "?",
+        "disclosureId": "1714443",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714443"
+      },
+      {
         "date": "18.12.2026 12:36:24",
         "title": "Özel Durum Açıklaması (Genel)",
         "category": "Ozel Durum (Genel)",
@@ -243934,24 +243961,6 @@
         "direction": "?",
         "disclosureId": "1693419",
         "url": "https://www.kap.org.tr/tr/Bildirim/1693419"
-      },
-      {
-        "date": "04.11.2026 17:51:40",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1692520",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1692520"
-      },
-      {
-        "date": "03.11.2026 15:58:28",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1691621",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1691621"
       }
     ],
     "VAKVK": [
@@ -244317,6 +244326,24 @@
       }
     ],
     "VAKKO": [
+      {
+        "date": "21.12.2026 16:52:47",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714397",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714397"
+      },
+      {
+        "date": "21.12.2026 14:34:33",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714246",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714246"
+      },
       {
         "date": "09.12.2026 13:35:58",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -245858,6 +245885,24 @@
     ],
     "VERUS": [
       {
+        "date": "18.12.2026 19:41:09",
+        "title": "Şirket Genel Bilgi Formu",
+        "category": "Sirket Bilgi",
+        "importance": "governance",
+        "direction": "0",
+        "disclosureId": "1713915",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713915"
+      },
+      {
+        "date": "18.12.2026 19:32:06",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713910",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713910"
+      },
+      {
         "date": "18.12.2026 13:34:31",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -246198,27 +246243,36 @@
         "direction": "0",
         "disclosureId": "1656044",
         "url": "https://www.kap.org.tr/tr/Bildirim/1656044"
-      },
-      {
-        "date": "31.08.2026 10:02:19",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1656022",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1656022"
-      },
-      {
-        "date": "28.08.2026 15:50:08",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1655647",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1655647"
       }
     ],
     "VERTU": [
+      {
+        "date": "21.12.2026 17:28:12",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714459",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714459"
+      },
+      {
+        "date": "18.12.2026 19:38:33",
+        "title": "Şirket Genel Bilgi Formu",
+        "category": "Sirket Bilgi",
+        "importance": "governance",
+        "direction": "0",
+        "disclosureId": "1713912",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713912"
+      },
+      {
+        "date": "18.12.2026 19:38:06",
+        "title": "Özel Durum Açıklaması (Genel)",
+        "category": "Ozel Durum (Genel)",
+        "importance": "high",
+        "direction": "?",
+        "disclosureId": "1713911",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713911"
+      },
       {
         "date": "15.12.2026 16:41:34",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -246551,36 +246605,18 @@
         "direction": "0",
         "disclosureId": "1664548",
         "url": "https://www.kap.org.tr/tr/Bildirim/1664548"
-      },
+      }
+    ],
+    "VESBE": [
       {
-        "date": "16.09.2026 13:19:57",
+        "date": "18.12.2026 17:38:19",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
         "importance": "noise",
         "direction": "0",
-        "disclosureId": "1663839",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1663839"
+        "disclosureId": "1713803",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713803"
       },
-      {
-        "date": "03.09.2026 21:43:26",
-        "title": "BIST Pay Endeksleri",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1658688",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1658688"
-      },
-      {
-        "date": "03.09.2026 18:11:53",
-        "title": "Hak Kullanım Süreç İptal Bildirimi",
-        "category": "Hak Kullanimi",
-        "importance": "governance",
-        "direction": "0",
-        "disclosureId": "1658526",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1658526"
-      }
-    ],
-    "VESBE": [
       {
         "date": "18.12.2026 17:23:46",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -246931,18 +246967,18 @@
         "direction": "0",
         "disclosureId": "1660750",
         "url": "https://www.kap.org.tr/tr/Bildirim/1660750"
-      },
-      {
-        "date": "09.09.2026 12:20:06",
-        "title": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-        "category": "Borclanma Araci",
-        "importance": "debt",
-        "direction": "0",
-        "disclosureId": "1660748",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1660748"
       }
     ],
     "VESTL": [
+      {
+        "date": "19.12.2026 00:13:59",
+        "title": "BIST Pay Endeksleri",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
       {
         "date": "18.12.2026 17:32:25",
         "title": "Kredi Derecelendirmesi",
@@ -247293,15 +247329,6 @@
         "direction": "0",
         "disclosureId": "1689479",
         "url": "https://www.kap.org.tr/tr/Bildirim/1689479"
-      },
-      {
-        "date": "26.10.2026 13:27:32",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1687258",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1687258"
       }
     ],
     "VKING": [
@@ -250937,6 +250964,15 @@
     ],
     "YYLGD": [
       {
+        "date": "19.12.2026 22:17:11",
+        "title": "Payların Geri Alınmasına İlişkin Bildirim",
+        "category": "Geri Alim",
+        "importance": "high",
+        "direction": "+",
+        "disclosureId": "1713972",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713972"
+      },
+      {
         "date": "16.12.2026 18:12:29",
         "title": "Payların Geri Alınmasına İlişkin Bildirim",
         "category": "Geri Alim",
@@ -251286,18 +251322,18 @@
         "direction": "?",
         "disclosureId": "1660392",
         "url": "https://www.kap.org.tr/tr/Bildirim/1660392"
-      },
+      }
+    ],
+    "YAYLA": [
       {
-        "date": "03.09.2026 21:43:26",
+        "date": "19.12.2026 00:13:59",
         "title": "BIST Pay Endeksleri",
         "category": "Piyasa/Teknik",
         "importance": "noise",
         "direction": "0",
-        "disclosureId": "1658688",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1658688"
-      }
-    ],
-    "YAYLA": [
+        "disclosureId": "1713970",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713970"
+      },
       {
         "date": "14.12.2026 10:45:20",
         "title": "Pay Bazında Devre Kesici Bildirimi",
@@ -251648,15 +251684,6 @@
         "direction": "0",
         "disclosureId": "1650252",
         "url": "https://www.kap.org.tr/tr/Bildirim/1650252"
-      },
-      {
-        "date": "14.08.2026 12:45:30",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1649973",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1649973"
       }
     ],
     "YGGYO": [
@@ -271579,6 +271606,24 @@
     ],
     "VEYAS": [
       {
+        "date": "21.12.2026 13:03:06",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714197",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714197"
+      },
+      {
+        "date": "21.12.2026 12:26:11",
+        "title": "Pay Bazında Devre Kesici Bildirimi",
+        "category": "Piyasa/Teknik",
+        "importance": "noise",
+        "direction": "0",
+        "disclosureId": "1714181",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1714181"
+      },
+      {
         "date": "17.12.2026 15:02:16",
         "title": "Pay Bazında Devre Kesici Bildirimi",
         "category": "Piyasa/Teknik",
@@ -271919,24 +271964,6 @@
         "direction": "0",
         "disclosureId": "1684320",
         "url": "https://www.kap.org.tr/tr/Bildirim/1684320"
-      },
-      {
-        "date": "20.10.2026 11:20:42",
-        "title": "Özel Durum Açıklaması (Genel)",
-        "category": "Ozel Durum (Genel)",
-        "importance": "high",
-        "direction": "?",
-        "disclosureId": "1684319",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1684319"
-      },
-      {
-        "date": "19.10.2026 17:27:08",
-        "title": "Pay Bazında Devre Kesici Bildirimi",
-        "category": "Piyasa/Teknik",
-        "importance": "noise",
-        "direction": "0",
-        "disclosureId": "1683886",
-        "url": "https://www.kap.org.tr/tr/Bildirim/1683886"
       }
     ],
     "CITAS": [
