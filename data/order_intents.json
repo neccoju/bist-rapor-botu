@@ -1,9 +1,23 @@
 ﻿{
     "Version":  1,
-    "UpdatedAt":  "2026-12-25T18:16:21.6868036Z",
+    "UpdatedAt":  "2026-12-28T18:16:13.9853140Z",
     "Mode":  "PaperOnly",
     "Notes":  "Gerçek emir değildir; raporun ürettiği teorik işlem niyetlerinin denetim kaydıdır.",
     "Intents":  [
-
+                    {
+                        "Id":  "InstantEntry:InstantEntry:6:ENKAI:2026-12-28T18:16:13.9853140Z",
+                        "CreatedAt":  "2026-12-28T18:16:13.9853140Z",
+                        "Source":  "InstantEntry",
+                        "PortfolioId":  "InstantEntry",
+                        "PortfolioName":  "Anlık Fırsat Portföyü",
+                        "Side":  "Buy",
+                        "Symbol":  "ENKAI",
+                        "Company":  "ENKA İNŞAAT VE SANAYİ A.Ş.",
+                        "Price":  78.3,
+                        "Quantity":  63.85696,
+                        "AmountTL":  5000,
+                        "Note":  "Günlük anlık fırsat bütçesiyle alındı. Sıkı anlık alış filtresi geçti: skor 85+, MACD yeni sıfır kesişimi veya pozitif ivme + 52H %20-50 bandı. Haftalık MACD histogramı son 8 haftada 5/7 kez, son 3 hafta üst üste iyileşti; son 0.05, önceki -0.06. Histogram negatiften pozitife bu hafta geçti; erken dönüş sinyali en güçlü teknik gerekçe. Backtestte sıfır üstüne yeni dönüş yüksek kazanma oranı verdi; skorda teyit olarak öne alındı. Temel filtre geçti: bilanço 62.2, kalite 62.5, değer 80.4; son 5 çeyrek kârlı. RSI 49.6; aşırı alıma girmeden momentum toparlanması var. 52 haftalık bandın dipten sonraki %10-20 bölgesinde: konum 10.3%, dibe mesafe 5.1%; backtestte en dengeli dönüş bölgesi. Sektör rotasyonu Zayıf; BIST100e göre ortalama fark -8.5 puan. FD/FAVÖK 8.29; ucuz/makul değerleme filtresinde.",
+                        "Mode":  "PaperOnly"
+                    }
                 ]
 }
