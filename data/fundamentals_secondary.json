@@ -1,406 +1,614 @@
 {
- "generatedAt": "2026-12-25T12:26:27.674390+00:00",
+ "generatedAt": "2026-12-28T14:39:23.084488+00:00",
  "source": "isyatirim-screener",
  "asOfNote": "Is Yatirim cari F/K, PD/DD, ROE + analist hedef fiyat/potansiyel (ikinci kaynak).",
- "count": 53,
+ "count": 79,
  "items": {
+  "AEFES": {
+   "pe": 10.37,
+   "pb": 0.59,
+   "roe": 6.65,
+   "mcapMnTL": 84552.63,
+   "targetPriceTL": 32.0,
+   "upsidePotentialPct": 124.09
+  },
+  "AGESA": {
+   "pe": 4.9,
+   "pb": 2.66,
+   "roe": 69.27,
+   "mcapMnTL": 37944.0,
+   "targetPriceTL": 384.83,
+   "upsidePotentialPct": 82.56
+  },
+  "AGHOL": {
+   "pe": 18.67,
+   "pb": 0.38,
+   "roe": 2.33,
+   "mcapMnTL": 55428.46,
+   "targetPriceTL": 52.0,
+   "upsidePotentialPct": 128.47
+  },
+  "AKBNK": {
+   "pe": 4.77,
+   "pb": 0.93,
+   "roe": 38.94,
+   "mcapMnTL": 307060.0,
+   "targetPriceTL": 93.0,
+   "upsidePotentialPct": 57.49
+  },
+  "AKCNS": {
+   "pe": 28.91,
+   "pb": 0.9,
+   "roe": 3.49,
+   "mcapMnTL": 27396.08,
+   "targetPriceTL": 302.03,
+   "upsidePotentialPct": 111.06
+  },
+  "AKFYE": {
+   "pe": 6.45,
+   "pb": 0.25,
+   "roe": 4.69,
+   "mcapMnTL": 18241.71,
+   "targetPriceTL": 3.57,
+   "upsidePotentialPct": 40.44
+  },
+  "AKGRT": {
+   "pe": 2.63,
+   "pb": 0.66,
+   "roe": 28.3,
+   "mcapMnTL": 6173.96,
+   "targetPriceTL": 5.72,
+   "upsidePotentialPct": 49.34
+  },
+  "AKSEN": {
+   "pe": 17.75,
+   "pb": 1.02,
+   "roe": 6.68,
+   "mcapMnTL": 75051.9,
+   "targetPriceTL": 117.5,
+   "upsidePotentialPct": 91.99
+  },
+  "AKSGY": {
+   "pe": 4.54,
+   "pb": 0.34,
+   "roe": 8.77,
+   "mcapMnTL": 19271.7,
+   "targetPriceTL": 14.51,
+   "upsidePotentialPct": 81.89
+  },
+  "ALARK": {
+   "pe": 7.58,
+   "pb": 0.44,
+   "roe": 6.73,
+   "mcapMnTL": 43868.4,
+   "targetPriceTL": 189.69,
+   "upsidePotentialPct": 80.31
+  },
+  "ALBRK": {
+   "pe": 2.2,
+   "pb": 0.58,
+   "roe": 30.58,
+   "mcapMnTL": 16750.0,
+   "targetPriceTL": 11.74,
+   "upsidePotentialPct": 75.2
+  },
+  "ANHYT": {
+   "pe": 4.71,
+   "pb": 2.42,
+   "roe": 58.41,
+   "mcapMnTL": 35260.0,
+   "targetPriceTL": 162.9,
+   "upsidePotentialPct": 98.66
+  },
+  "ANSGR": {
+   "pe": 2.95,
+   "pb": 0.91,
+   "roe": 35.59,
+   "mcapMnTL": 44760.0,
+   "targetPriceTL": 45.08,
+   "upsidePotentialPct": 101.44
+  },
+  "ARCLK": {
+   "pe": -5.63,
+   "pb": 0.52,
+   "roe": -9.48,
+   "mcapMnTL": 37502.92,
+   "targetPriceTL": 98.16,
+   "upsidePotentialPct": 76.87
+  },
+  "ASTOR": {
+   "pe": 25.28,
+   "pb": 3.12,
+   "roe": 14.35,
+   "mcapMnTL": 127344.8,
+   "targetPriceTL": 297.24,
+   "upsidePotentialPct": 132.95
+  },
+  "ATAKP": {
+   "pe": -9.14,
+   "pb": 0.6,
+   "roe": -7.36,
+   "mcapMnTL": 4429.47,
+   "targetPriceTL": 40.23,
+   "upsidePotentialPct": 26.03
+  },
+  "AVPGY": {
+   "pe": 11.85,
+   "pb": 0.38,
+   "roe": 3.54,
+   "mcapMnTL": 18720.0,
+   "targetPriceTL": 85.97,
+   "upsidePotentialPct": 83.7
+  },
+  "AYDEM": {
+   "pe": 8.39,
+   "pb": 0.22,
+   "roe": 3.05,
+   "mcapMnTL": 11280.0,
+   "targetPriceTL": 30.14,
+   "upsidePotentialPct": 88.38
+  },
+  "AYGAZ": {
+   "pe": 3.65,
+   "pb": 0.57,
+   "roe": 18.53,
+   "mcapMnTL": 52971.98,
+   "targetPriceTL": 445.35,
+   "upsidePotentialPct": 84.79
+  },
+  "BALSU": {
+   "pe": 18.34,
+   "pb": 0.82,
+   "roe": 6.55,
+   "mcapMnTL": 8562.4,
+   "targetPriceTL": 0.0,
+   "upsidePotentialPct": -100.0
+  },
+  "BIMAS": {
+   "pe": 13.58,
+   "pb": 2.13,
+   "roe": 18.58,
+   "mcapMnTL": 471600.0,
+   "targetPriceTL": 592.09,
+   "upsidePotentialPct": 50.66
+  },
+  "BIZIM": {
+   "pe": -1.63,
+   "pb": -2.66,
+   "roe": 1943.96,
+   "mcapMnTL": 966.52,
+   "targetPriceTL": 0.0,
+   "upsidePotentialPct": -100.0
+  },
+  "BJKAS": {
+   "pe": -1.72,
+   "pb": 0.98,
+   "roe": -65.12,
+   "mcapMnTL": 4059.05,
+   "targetPriceTL": 0.0,
+   "upsidePotentialPct": -100.0
+  },
+  "BRSAN": {
+   "pe": 24.17,
+   "pb": 2.01,
+   "roe": 9.36,
+   "mcapMnTL": 95766.7,
+   "targetPriceTL": 952.0,
+   "upsidePotentialPct": 40.93
+  },
+  "CCOLA": {
+   "pe": 9.84,
+   "pb": 2.01,
+   "roe": 24.26,
+   "mcapMnTL": 213633.3,
+   "targetPriceTL": 130.0,
+   "upsidePotentialPct": 70.27
+  },
+  "CIMSA": {
+   "pe": 7.54,
+   "pb": 0.87,
+   "roe": 12.93,
+   "mcapMnTL": 35497.49,
+   "targetPriceTL": 69.33,
+   "upsidePotentialPct": 84.69
+  },
   "DOAS": {
-   "pe": -36.1,
-   "pb": 0.28,
+   "pe": -35.04,
+   "pb": 0.27,
    "roe": -0.82,
-   "mcapMnTL": 21505.0,
+   "mcapMnTL": 20878.0,
    "targetPriceTL": 148.7,
-   "upsidePotentialPct": 52.12
+   "upsidePotentialPct": 56.69
   },
   "DOHOL": {
-   "pe": 5.63,
-   "pb": 0.47,
+   "pe": 5.76,
+   "pb": 0.48,
    "roe": 9.45,
-   "mcapMnTL": 48021.88,
+   "mcapMnTL": 49094.85,
    "targetPriceTL": 35.83,
-   "upsidePotentialPct": 95.27
+   "upsidePotentialPct": 91.0
   },
   "EKGYO": {
-   "pe": -35.93,
+   "pe": -35.73,
    "pb": 0.34,
    "roe": -1.05,
-   "mcapMnTL": 55556.0,
+   "mcapMnTL": 55252.0,
    "targetPriceTL": 27.83,
-   "upsidePotentialPct": 90.35
+   "upsidePotentialPct": 91.39
   },
   "ENJSA": {
-   "pe": 12.34,
+   "pe": 12.31,
    "pb": 1.04,
    "roe": 9.62,
-   "mcapMnTL": 124012.24,
+   "mcapMnTL": 123657.92,
    "targetPriceTL": 173.54,
-   "upsidePotentialPct": 65.27
+   "upsidePotentialPct": 65.75
   },
   "ENKAI": {
-   "pe": 11.68,
-   "pb": 1.1,
+   "pe": 11.65,
+   "pb": 1.09,
    "roe": 10.32,
-   "mcapMnTL": 474000.0,
+   "mcapMnTL": 472800.0,
    "targetPriceTL": 120.0,
-   "upsidePotentialPct": 51.9
+   "upsidePotentialPct": 52.28
   },
   "ENTRA": {
-   "pe": -20.68,
-   "pb": 0.4,
+   "pe": -20.5,
+   "pb": 0.39,
    "roe": -2.32,
-   "mcapMnTL": 18667.34,
+   "mcapMnTL": 18505.72,
    "targetPriceTL": 6.7,
-   "upsidePotentialPct": 45.03
+   "upsidePotentialPct": 46.29
   },
   "EREGL": {
-   "pe": 23.56,
-   "pb": 0.66,
+   "pe": 23.26,
+   "pb": 0.65,
    "roe": 3.05,
-   "mcapMnTL": 221340.0,
+   "mcapMnTL": 218540.0,
    "targetPriceTL": 45.0,
-   "upsidePotentialPct": 42.31
+   "upsidePotentialPct": 44.14
   },
   "FROTO": {
-   "pe": 6.59,
-   "pb": 1.09,
+   "pe": 6.52,
+   "pb": 1.08,
    "roe": 18.32,
-   "mcapMnTL": 214055.1,
+   "mcapMnTL": 211949.64,
    "targetPriceTL": 112.0,
-   "upsidePotentialPct": 83.61
+   "upsidePotentialPct": 85.44
   },
   "GARAN": {
-   "pe": 4.78,
-   "pb": 1.14,
+   "pe": 4.74,
+   "pb": 1.13,
    "roe": 47.59,
-   "mcapMnTL": 590940.0,
+   "mcapMnTL": 586740.0,
    "targetPriceTL": 195.0,
-   "upsidePotentialPct": 38.59
+   "upsidePotentialPct": 39.58
   },
   "GOKNR": {
-   "pe": 12.33,
-   "pb": 0.35,
+   "pe": 12.76,
+   "pb": 0.36,
    "roe": 3.11,
-   "mcapMnTL": 4130.0,
+   "mcapMnTL": 4273.5,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "GRSEL": {
-   "pe": 6.23,
-   "pb": 1.46,
+   "pe": 6.29,
+   "pb": 1.48,
    "roe": 29.47,
-   "mcapMnTL": 22185.0,
+   "mcapMnTL": 22419.6,
    "targetPriceTL": 399.33,
-   "upsidePotentialPct": 83.6
+   "upsidePotentialPct": 81.68
   },
   "GWIND": {
-   "pe": 4.06,
-   "pb": 0.48,
+   "pe": 3.86,
+   "pb": 0.46,
    "roe": 13.96,
-   "mcapMnTL": 9293.4,
-   "targetPriceTL": 32.35,
-   "upsidePotentialPct": 87.97
+   "mcapMnTL": 8818.2,
+   "targetPriceTL": 31.61,
+   "upsidePotentialPct": 93.57
   },
   "HALKB": {
-   "pe": 8.34,
-   "pb": 1.13,
+   "pe": 8.42,
+   "pb": 1.14,
    "roe": 15.0,
-   "mcapMnTL": 276757.65,
+   "mcapMnTL": 279487.87,
    "targetPriceTL": 46.0,
-   "upsidePotentialPct": 19.42
+   "upsidePotentialPct": 18.25
   },
   "HTTBT": {
-   "pe": 13.39,
-   "pb": 1.86,
+   "pe": 14.1,
+   "pb": 1.95,
    "roe": 15.9,
-   "mcapMnTL": 6936.0,
+   "mcapMnTL": 7302.0,
    "targetPriceTL": 51.7,
-   "upsidePotentialPct": 123.62
+   "upsidePotentialPct": 112.41
   },
   "ISCTR": {
-   "pe": 5.08,
-   "pb": 0.71,
+   "pe": 5.32,
+   "pb": 0.74,
    "roe": 15.25,
-   "mcapMnTL": 324499.61,
+   "mcapMnTL": 339999.59,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "ISGYO": {
-   "pe": -14.18,
-   "pb": 0.26,
+   "pe": -14.43,
+   "pb": 0.27,
    "roe": -2.07,
-   "mcapMnTL": 16298.75,
+   "mcapMnTL": 16586.38,
    "targetPriceTL": 35.62,
-   "upsidePotentialPct": 109.5
+   "upsidePotentialPct": 105.87
   },
   "KCAER": {
-   "pe": 19.62,
-   "pb": 1.11,
+   "pe": 21.57,
+   "pb": 1.22,
    "roe": 6.44,
-   "mcapMnTL": 17196.7,
+   "mcapMnTL": 18901.05,
    "targetPriceTL": 18.83,
-   "upsidePotentialPct": 109.69
+   "upsidePotentialPct": 90.78
   },
   "KCHOL": {
-   "pe": 7.04,
+   "pe": 7.0,
    "pb": 0.54,
    "roe": 8.7,
-   "mcapMnTL": 458490.37,
+   "mcapMnTL": 455954.47,
    "targetPriceTL": 308.0,
-   "upsidePotentialPct": 70.35
+   "upsidePotentialPct": 71.3
   },
   "KOTON": {
    "pe": -2.98,
-   "pb": 1.02,
+   "pb": 1.03,
    "roe": -32.26,
-   "mcapMnTL": 6164.3,
+   "mcapMnTL": 6172.6,
    "targetPriceTL": 18.37,
-   "upsidePotentialPct": 147.2
+   "upsidePotentialPct": 146.87
   },
   "KRDMD": {
-   "pe": 6.66,
-   "pb": 0.33,
+   "pe": 6.4,
+   "pb": 0.32,
    "roe": 6.42,
-   "mcapMnTL": 26106.36,
+   "mcapMnTL": 25107.67,
    "targetPriceTL": 48.0,
-   "upsidePotentialPct": 43.45
+   "upsidePotentialPct": 49.16
   },
   "LILAK": {
-   "pe": 14.5,
-   "pb": 0.54,
+   "pe": 14.76,
+   "pb": 0.55,
    "roe": 4.18,
-   "mcapMnTL": 10578.7,
+   "mcapMnTL": 10767.5,
    "targetPriceTL": 42.0,
-   "upsidePotentialPct": 134.24
+   "upsidePotentialPct": 130.14
   },
   "LOGO": {
-   "pe": 11.87,
-   "pb": 2.27,
+   "pe": 12.0,
+   "pb": 2.29,
    "roe": 22.2,
-   "mcapMnTL": 11096.0,
+   "mcapMnTL": 11219.5,
    "targetPriceTL": 200.26,
-   "upsidePotentialPct": 71.46
+   "upsidePotentialPct": 69.57
   },
   "MAVI": {
-   "pe": 11.94,
-   "pb": 1.2,
+   "pe": 11.79,
+   "pb": 1.19,
    "roe": 11.24,
-   "mcapMnTL": 20021.7,
+   "mcapMnTL": 19767.46,
    "targetPriceTL": 57.14,
-   "upsidePotentialPct": 126.74
+   "upsidePotentialPct": 129.65
   },
   "MGROS": {
-   "pe": 13.0,
-   "pb": 0.73,
+   "pe": 12.89,
+   "pb": 0.72,
    "roe": 6.39,
-   "mcapMnTL": 73689.07,
+   "mcapMnTL": 73055.38,
    "targetPriceTL": 957.17,
-   "upsidePotentialPct": 135.18
+   "upsidePotentialPct": 137.22
   },
   "MOGAN": {
-   "pe": -1.86,
+   "pe": -1.85,
    "pb": 0.19,
    "roe": -11.44,
-   "mcapMnTL": 17105.16,
+   "mcapMnTL": 17031.95,
    "targetPriceTL": 10.96,
-   "upsidePotentialPct": 56.41
+   "upsidePotentialPct": 57.08
   },
   "MPARK": {
-   "pe": 11.71,
-   "pb": 1.9,
+   "pe": 11.97,
+   "pb": 1.94,
    "roe": 18.75,
-   "mcapMnTL": 83758.85,
+   "mcapMnTL": 85573.47,
    "targetPriceTL": 735.42,
-   "upsidePotentialPct": 67.71
+   "upsidePotentialPct": 64.16
   },
   "OYAKC": {
-   "pe": 11.72,
+   "pe": 11.7,
    "pb": 0.95,
    "roe": 9.48,
-   "mcapMnTL": 79099.14,
+   "mcapMnTL": 79001.91,
    "targetPriceTL": 34.76,
-   "upsidePotentialPct": 113.67
+   "upsidePotentialPct": 113.94
   },
   "PETKM": {
-   "pe": -13.88,
+   "pe": -13.93,
    "pb": 0.48,
    "roe": -3.72,
-   "mcapMnTL": 37407.74,
+   "mcapMnTL": 37559.81,
    "targetPriceTL": 18.0,
-   "upsidePotentialPct": 21.95
+   "upsidePotentialPct": 21.46
   },
   "PGSUS": {
-   "pe": 33.2,
-   "pb": 0.63,
+   "pe": 32.96,
+   "pb": 0.62,
    "roe": 2.04,
-   "mcapMnTL": 82600.0,
+   "mcapMnTL": 82000.0,
    "targetPriceTL": 232.0,
-   "upsidePotentialPct": 40.43
+   "upsidePotentialPct": 41.46
   },
   "RGYAS": {
-   "pe": 2.89,
+   "pe": 2.91,
    "pb": 0.28,
    "roe": 11.31,
-   "mcapMnTL": 49484.5,
+   "mcapMnTL": 49981.0,
    "targetPriceTL": 314.04,
-   "upsidePotentialPct": 110.06
+   "upsidePotentialPct": 107.97
   },
   "SAHOL": {
-   "pe": 6.21,
-   "pb": 0.36,
+   "pe": 6.19,
+   "pb": 0.35,
    "roe": 6.46,
-   "mcapMnTL": 157108.12,
+   "mcapMnTL": 156688.05,
    "targetPriceTL": 172.0,
-   "upsidePotentialPct": 129.95
+   "upsidePotentialPct": 130.56
   },
   "SELEC": {
-   "pe": 24.31,
-   "pb": 1.8,
+   "pe": 26.56,
+   "pb": 1.97,
    "roe": 8.59,
-   "mcapMnTL": 71042.4,
+   "mcapMnTL": 77625.0,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "SOKM": {
-   "pe": -9.71,
-   "pb": 0.49,
+   "pe": -9.87,
+   "pb": 0.5,
    "roe": -5.53,
-   "mcapMnTL": 21061.8,
+   "mcapMnTL": 21417.77,
    "targetPriceTL": 95.86,
-   "upsidePotentialPct": 170.02
+   "upsidePotentialPct": 165.53
   },
   "TABGD": {
-   "pe": 17.45,
-   "pb": 1.5,
+   "pe": 17.69,
+   "pb": 1.52,
    "roe": 9.89,
-   "mcapMnTL": 43322.21,
+   "mcapMnTL": 43897.06,
    "targetPriceTL": 337.58,
-   "upsidePotentialPct": 103.6
+   "upsidePotentialPct": 100.94
   },
   "TAVHL": {
-   "pe": 11.31,
-   "pb": 1.07,
+   "pe": 11.25,
+   "pb": 1.06,
    "roe": 10.32,
-   "mcapMnTL": 102808.59,
+   "mcapMnTL": 102263.67,
    "targetPriceTL": 470.0,
-   "upsidePotentialPct": 66.08
+   "upsidePotentialPct": 66.96
   },
   "TCELL": {
-   "pe": 8.15,
-   "pb": 0.54,
+   "pe": 8.05,
+   "pb": 0.53,
    "roe": 7.62,
-   "mcapMnTL": 179080.0,
+   "mcapMnTL": 176880.0,
    "targetPriceTL": 124.05,
-   "upsidePotentialPct": 52.4
+   "upsidePotentialPct": 54.3
   },
   "THYAO": {
-   "pe": 3.21,
+   "pe": 3.18,
    "pb": 0.41,
    "roe": 14.78,
-   "mcapMnTL": 469545.0,
+   "mcapMnTL": 465405.0,
    "targetPriceTL": 584.5,
-   "upsidePotentialPct": 71.79
+   "upsidePotentialPct": 73.31
   },
   "TKFEN": {
-   "pe": -20.72,
-   "pb": 1.7,
+   "pe": -20.14,
+   "pb": 1.65,
    "roe": -8.83,
-   "mcapMnTL": 66785.0,
+   "mcapMnTL": 64935.0,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "TKNSA": {
-   "pe": -0.58,
-   "pb": -1.29,
+   "pe": -0.59,
+   "pb": -1.31,
    "roe": 6213.84,
-   "mcapMnTL": 2166.78,
+   "mcapMnTL": 2190.9,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "TOASO": {
-   "pe": 8.28,
-   "pb": 2.0,
+   "pe": 8.16,
+   "pb": 1.97,
    "roe": 27.96,
-   "mcapMnTL": 145375.0,
+   "mcapMnTL": 143250.0,
    "targetPriceTL": 450.0,
-   "upsidePotentialPct": 54.77
+   "upsidePotentialPct": 57.07
   },
   "TRALT": {
-   "pe": 22.64,
-   "pb": 1.92,
+   "pe": 22.42,
+   "pb": 1.9,
    "roe": 9.64,
-   "mcapMnTL": 105554.4,
+   "mcapMnTL": 104529.6,
    "targetPriceTL": 56.0,
-   "upsidePotentialPct": 69.9
+   "upsidePotentialPct": 71.57
   },
   "TRGYO": {
-   "pe": 11.26,
+   "pe": 11.37,
    "pb": 0.49,
    "roe": 4.9,
-   "mcapMnTL": 79950.0,
+   "mcapMnTL": 80700.0,
    "targetPriceTL": 143.32,
-   "upsidePotentialPct": 79.26
+   "upsidePotentialPct": 77.59
   },
   "TSKB": {
-   "pe": 2.28,
+   "pe": 2.29,
    "pb": 0.46,
    "roe": 22.18,
-   "mcapMnTL": 24220.0,
+   "mcapMnTL": 24304.0,
    "targetPriceTL": 14.55,
-   "upsidePotentialPct": 68.21
+   "upsidePotentialPct": 67.63
   },
   "TTKOM": {
-   "pe": 5.38,
+   "pe": 5.34,
    "pb": 0.5,
    "roe": 10.9,
-   "mcapMnTL": 143570.0,
+   "mcapMnTL": 142450.0,
    "targetPriceTL": 71.06,
-   "upsidePotentialPct": 73.23
+   "upsidePotentialPct": 74.59
   },
   "TTRAK": {
-   "pe": -24.22,
-   "pb": 1.72,
+   "pe": -24.13,
+   "pb": 1.71,
    "roe": -7.75,
-   "mcapMnTL": 34222.87,
+   "mcapMnTL": 34097.79,
    "targetPriceTL": 500.0,
-   "upsidePotentialPct": 46.2
+   "upsidePotentialPct": 46.74
   },
   "TUPRS": {
-   "pe": 5.17,
-   "pb": 1.28,
+   "pe": 5.13,
+   "pb": 1.27,
    "roe": 29.95,
-   "mcapMnTL": 671006.57,
+   "mcapMnTL": 665226.18,
    "targetPriceTL": 477.0,
-   "upsidePotentialPct": 36.97
+   "upsidePotentialPct": 38.16
   },
   "TURSG": {
-   "pe": 3.98,
-   "pb": 0.93,
+   "pe": 3.94,
+   "pb": 0.92,
    "roe": 26.81,
-   "mcapMnTL": 52000.0,
+   "mcapMnTL": 51400.0,
    "targetPriceTL": 5.91,
-   "upsidePotentialPct": 127.37
+   "upsidePotentialPct": 130.02
   },
   "ULKER": {
-   "pe": 7.41,
+   "pe": 7.47,
    "pb": 0.39,
    "roe": 6.0,
-   "mcapMnTL": 20827.16,
+   "mcapMnTL": 20993.33,
    "targetPriceTL": 151.01,
-   "upsidePotentialPct": 167.75
+   "upsidePotentialPct": 165.63
   },
   "VAKBN": {
-   "pe": 3.61,
+   "pe": 3.59,
    "pb": 0.74,
    "roe": 23.73,
-   "mcapMnTL": 265548.38,
+   "mcapMnTL": 264556.79,
    "targetPriceTL": 45.0,
-   "upsidePotentialPct": 68.04
+   "upsidePotentialPct": 68.67
   },
   "VESBE": {
-   "pe": -0.68,
+   "pe": -0.67,
    "pb": 0.11,
    "roe": -17.16,
-   "mcapMnTL": 4688.0,
+   "mcapMnTL": 4672.0,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
@@ -408,25 +616,25 @@
    "pe": -0.12,
    "pb": 0.21,
    "roe": -110.56,
-   "mcapMnTL": 3515.58,
+   "mcapMnTL": 3616.22,
    "targetPriceTL": 0.0,
    "upsidePotentialPct": -100.0
   },
   "YATAS": {
-   "pe": 4.85,
-   "pb": 0.19,
+   "pe": 4.9,
+   "pb": 0.2,
    "roe": 4.59,
-   "mcapMnTL": 2624.48,
+   "mcapMnTL": 2652.94,
    "targetPriceTL": 37.78,
-   "upsidePotentialPct": 115.64
+   "upsidePotentialPct": 113.33
   },
   "YKBNK": {
-   "pe": 5.45,
+   "pe": 5.47,
    "pb": 0.94,
    "roe": 18.96,
-   "mcapMnTL": 277570.11,
+   "mcapMnTL": 278752.69,
    "targetPriceTL": 48.0,
-   "upsidePotentialPct": 46.08
+   "upsidePotentialPct": 45.46
   }
  }
 }
