@@ -1,9 +1,39 @@
 {
- "generatedAt": "2026-12-28T23:57:05.967929+00:00",
+ "generatedAt": "2026-12-29T21:33:07.645574+00:00",
  "source": "Google News RSS (TR) + kural tabanli siniflandirici",
  "note": "Baslik-kurali siniflandirmasi kabadir; rejim motoru bu olaylari dusuk guvenle ve sinirli sayida kullanir.",
- "count": 2,
+ "count": 5,
  "items": [
+  {
+   "id": "358f0766fa55",
+   "title": "6 puanlık sapma; yıl sonu enflasyon beklentisi yüzde 29,89’a çıktı - TR724",
+   "source": "TR724",
+   "date": "2026-12-29T14:21:47+00:00",
+   "engine": "rule",
+   "eventType": "inflation",
+   "direction": -1,
+   "confidence": 0.25
+  },
+  {
+   "id": "c2abc78bf1a2",
+   "title": "Brent petrolün varil fiyatı 90,89 dolara yükseldi - Ensonhaber",
+   "source": "Ensonhaber",
+   "date": "2026-12-29T06:52:43+00:00",
+   "engine": "rule",
+   "eventType": "fx_pressure",
+   "direction": -1,
+   "confidence": 0.35
+  },
+  {
+   "id": "8eb5fd9de3c8",
+   "title": "Petrol fiyatları güne düşüşle başladı: Brent 88,94 dolara indi - Evrensel",
+   "source": "Evrensel",
+   "date": "2026-12-29T05:02:00+00:00",
+   "engine": "rule",
+   "eventType": "commodity_oil",
+   "direction": 1,
+   "confidence": 0.35
+  },
   {
    "id": "642e337c97f5",
    "title": "Brent petrol 90 doların altına geriledi - EKOTÜRK",
